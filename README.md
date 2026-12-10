@@ -1,46 +1,56 @@
+![InCircle project banner](assets/banner.svg)
+
 # InCircle
 
-### Hyperlocal News & Social Media Platform
+Neighborhood news and community media need a feed that serves local interests. InCircle is an independently developed and published Flutter Android application for regional news, short videos and community interaction.
 
-An independently developed Android application
-focused on local news and community content.
+[View the Android app on Google Play](https://play.google.com/store/apps/details?id=com.incircle.news)
 
-## Product overview
+## Implemented functionality
 
-- Hyperlocal content discovery
-- Short-form video and social interactions
-- User authentication
-- Push notifications
-- Cloud media integration
+- The published Play Store listing describes local feeds, reels, sharing, direct messages and co-watching.
+- Public portfolio materials describe account authentication, push notifications and cloud media delivery.
+- Release candidate backend migration and feed work are described separately from the published experience.
 
-## Product traction
+## Technology stack
 
-Self-reported Google Play Console figures, December 2026:
+Flutter and Dart power the client. Public portfolio materials describe Firebase Authentication, Firebase Cloud Messaging and Cloudflare R2 media delivery. Supabase, PostgreSQL, Python and FastAPI appear in the public engineering and migration discussion.
 
-| Metric | Value |
-|---|---:|
-| Device acquisitions | 232 |
-| Monthly active devices | 101 |
+## Architecture
 
-## Engineering stack
+```mermaid
+flowchart LR
+    A[Flutter Android client] --> I[Account authentication]
+    A --> F[Local news and community feed]
+    F --> M[Cloud media delivery]
+    P[Push notifications] --> A
+```
 
-Flutter, Dart, Supabase, PostgreSQL,
-Firebase Authentication, FCM, Cloudflare R2,
-Python and FastAPI.
+## Data and execution flow
 
-Backend migration and feed optimization include
-release-candidate development work.
+Readers browse local content. The public rollout materials describe sign-in, cloud media for feed items and push updates. The diagram represents the public product boundary.
 
-## Source availability
+## Engineering decisions
 
-This repository is a public product showcase.
+The public architecture describes mobile experience, identity, media and notifications as distinct responsibilities. Private backend topology and the migration rollout are not established by the public materials.
 
-The actual application source code, production
-configuration, database schema and credentials
-remain private.
+## Repository structure
+
+| Path | Responsibility |
+| --- | --- |
+| [`README.md`](README.md) | Public showcase |
+| [`assets/banner.svg`](assets/banner.svg) | Original project artwork |
+
+## Setup and limitations
+
+The repository contains the public product showcase. The production client is available through the store listing. Release candidate backend changes remain separate from confirmed deployed features.
+
+## Security and privacy
+
+The publication contains public product information. Proprietary code, credentials, database schemas and deployment configuration stay private.
 
 ## Developer
 
-Nihar Thatikonda
+Nihar Thatikonda · Applied AI and Software Developer
 
-[Personal portfolio](https://nihar-thatikonda.pages.dev)
+[GitHub profile](https://github.com/polymath91) · [Developer portfolio](https://nihar-thatikonda.pages.dev)
